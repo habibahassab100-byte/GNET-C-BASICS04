@@ -10,8 +10,10 @@ namespace GNET_C_BASICS04
     {
         private string password;
         internal int copiesInStock = 5;
+        public string Title;
+    
 
-    }
+}
 
     #endregion
 
@@ -31,11 +33,17 @@ namespace GNET_C_BASICS04
             #region QUESTION 2
             //  Add an internal int copiesInStock = 5; field to Book.Print it from Main.Does it compile?
             //Why?
-            Book book = new Book();
-            Console.WriteLine(book.copiesInStock);
+            //Book book = new Book();
+            //Console.WriteLine(book.copiesInStock);
 
             #endregion
+            #region Question 3
+            // Add a public string Title; field to Book.Set it and print it from Main.
 
+            Book book = new Book();
+            book.Title = "Oliver Twist";
+            Console.WriteLine(book.Title);
+            #endregion
         }
-}
+    }
 }
