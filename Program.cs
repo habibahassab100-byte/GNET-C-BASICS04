@@ -3,19 +3,24 @@ using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace GNET_C_BASICS04
 {
+
+   public enum Genre { Fiction, NonFiction, Science }
     #region Question 1 
     //Add a private string password = "secret"; field to a Book class. Try to print it from Main
     //(outside the class). What happens, and why?
+
     public class Book
     {
-        private string password;
+        private string password = "secret";
+        #endregion
         internal int copiesInStock = 5;
         public string Title;
+        public Genre Genre { get; set; }
+
+
+    }
+
     
-
-}
-
-    #endregion
 
     internal class Program
     {
@@ -40,10 +45,17 @@ namespace GNET_C_BASICS04
             #region Question 3
             // Add a public string Title; field to Book.Set it and print it from Main.
 
+            // Book book = new Book();
+            // book.Title = "Oliver Twist";
+            // Console.WriteLine(book.Title);
+            #endregion
+            #region Question 4 
+            // Declare an enum Genre { Fiction, NonFiction, Science }. Add a Genre property to Book,
+            //assign it Genre.Science, and print it.
             Book book = new Book();
-            book.Title = "Oliver Twist";
-            Console.WriteLine(book.Title);
+            book.Genre = Genre.Science;
+            Console.WriteLine(book.Genre);
             #endregion
         }
-    }
+}
 }
