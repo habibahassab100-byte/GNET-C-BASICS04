@@ -1,10 +1,31 @@
-﻿namespace GNET_C_BASICS04
+﻿using System.Drawing;
+using static System.Runtime.InteropServices.JavaScript.JSType;
+
+namespace GNET_C_BASICS04
 {
+    #region Question 1 
+    //Add a private string password = "secret"; field to a Book class. Try to print it from Main
+    //(outside the class). What happens, and why?
+    public class Book
+    {
+        private string password;
+
+    }
+
+    #endregion
+
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
-        }
+
+            #region Question 1 
+            // Add a private string password = "secret"; field to a Book class. Try to print it from Main
+            //(outside the class). What happens, and why?
+            Book book = new Book();
+            book.password;
+            // Error CS0122: 'Book.password' is inaccessible due to its protection level
+            #endregion
+    }
     }
 }
